@@ -1,0 +1,40 @@
+{
+  "scenario": {
+    "id": "S12",
+    "category": "escalation",
+    "inputs": [
+      "This isn't my debt"
+    ],
+    "expected_state": "escalate",
+    "expected_reason": "dispute"
+  },
+  "result": {
+    "id": "S12",
+    "category": "escalation",
+    "status": "PASS",
+    "final_state": "escalate",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 1
+  },
+  "turns": [
+    {
+      "user": "This isn't my debt",
+      "reply": "I understand. I'll pass this to a team member who can review it with you.",
+      "next_state": "escalate",
+      "objection": "dispute",
+      "escalation_reason": "dispute",
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "escalate",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    }
+  ],
+  "state": "escalate",
+  "promise": null
+}

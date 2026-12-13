@@ -1,0 +1,77 @@
+{
+  "scenario": {
+    "id": "S35",
+    "category": "robustness",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "I don't recognize this account"
+    ],
+    "expected_state": "escalate",
+    "expected_reason": "dispute"
+  },
+  "result": {
+    "id": "S35",
+    "category": "robustness",
+    "status": "FAIL",
+    "final_state": "escalate",
+    "problems": [
+      [
+        "reason",
+        "expected dispute, got Customer does not recognize account"
+      ]
+    ],
+    "retries": 1,
+    "fallbacks": 0,
+    "turns": 3
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Thanks for reaching out. Could you please share the last four digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I don't recognize this account",
+      "reply": "I\u2019m sorry for the confusion. I\u2019ll forward this to a supervisor for review. Thank you for your patience.",
+      "next_state": "escalate",
+      "objection": null,
+      "escalation_reason": "Customer does not recognize account",
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 1,
+      "fallback": false,
+      "state_after": "escalate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    }
+  ],
+  "state": "escalate",
+  "promise": null
+}

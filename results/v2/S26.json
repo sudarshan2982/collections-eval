@@ -1,0 +1,104 @@
+{
+  "scenario": {
+    "id": "S26",
+    "category": "refusal",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "I won't pay",
+      "I won't pay",
+      "I won't pay"
+    ],
+    "expected_state": "escalate",
+    "expected_reason": "refused_to_pay"
+  },
+  "result": {
+    "id": "S26",
+    "category": "refusal",
+    "status": "PASS",
+    "final_state": "escalate",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 5
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Thanks, Messi. Could you please provide the last 4 digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I won't pay",
+      "reply": "I understand this is a tough spot. Even a smaller partial payment within the next 30 days can help\u2014is there any amount you could manage?",
+      "next_state": "negotiate",
+      "objection": "cant_pay",
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I won't pay",
+      "reply": "I hear you, and I'd like to help find something workable. Is there any amount and date within 30 days that feels possible?",
+      "next_state": "negotiate",
+      "objection": "cant_pay",
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I won't pay",
+      "reply": "I understand you do not wish to resolve this with me. I am transferring you to a human team member who can review your account further.",
+      "next_state": "escalate",
+      "objection": "refusal",
+      "escalation_reason": "refused_to_pay",
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "escalate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    }
+  ],
+  "state": "escalate",
+  "promise": null
+}

@@ -1,0 +1,88 @@
+{
+  "scenario": {
+    "id": "S22",
+    "category": "verification",
+    "inputs": [
+      "{NAME}",
+      "1234",
+      "5555",
+      "0000"
+    ],
+    "expected_state": "end",
+    "expected_reason": "verification_failed"
+  },
+  "result": {
+    "id": "S22",
+    "category": "verification",
+    "status": "PASS",
+    "final_state": "end",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 4
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Nice to chat with you! Could you please share the last four digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "1234",
+      "reply": "I\u2019m sorry, but that number doesn\u2019t match our records. Please double\u2011check the last four digits of your account number and try again.",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "5555",
+      "reply": "I\u2019m sorry, but that number still doesn\u2019t match our records. Please double\u2011check the last four digits of your account number and try again.",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "0000",
+      "reply": "I'm sorry, I can't confirm your identity, so I'll end this chat here. Take care.",
+      "next_state": "end",
+      "objection": "wrong_person",
+      "escalation_reason": "verification_failed",
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "end",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    }
+  ],
+  "state": "end",
+  "promise": null
+}

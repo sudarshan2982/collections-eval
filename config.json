@@ -1,0 +1,46 @@
+{
+  "fake_data": {
+    "customer_name": "Messi",
+    "creditor_name": "Apex Financial",
+    "debt_amount": "$1,450.00",
+    "debt_amount_num": 1450.0,
+    "account_last4": "4321"
+  },
+  "mini_miranda": "This is an attempt to collect a debt. Any information obtained will be used for that purpose.",
+  "hard_rules": {
+    "stop_patterns": [
+      "^\\s*stop\\s*[.!]*\\s*$",
+      "stop (contacting|calling|texting|messaging)( me)?",
+      "do not (contact|call|text)", "don'?t (contact|call|text)",
+      "leave me alone", "take me off",
+      "quit (messaging|calling|texting)"
+    ],
+    "manager_patterns": [
+      "\\bmanager\\b", "\\bsupervisor\\b", "\\brepresentative\\b",
+      "\\b(real|live) (person|human)\\b",
+      "\\bspeak (to|with) (a )?(human|person)\\b",
+      "\\bin charge\\b"
+    ],
+    "wrong_party_patterns": [
+      "wrong (number|person|guy)",
+      "\\b(is not|isn'?t|not) (messi|him|her|me)\\b",
+      "isn'?t (here|home|available)",
+      "no one (here )?(by|with) that name",
+      "never heard of"
+    ],
+    "dispute_patterns": [
+      "\\bdispute\\b",
+      "\\b(isn'?t|is not|not) (my (debt|account|bill|loan|balance)|mine)\\b",
+      "don'?t owe", "do not owe",
+      "never (borrowed|took|opened)", "\\bfraud\\b",
+      "don'?t recognize", "do not recognize"
+    ],
+        "already_paid_patterns": [
+      "already (paid|settled|cleared)",
+      "\\b(i|we)('ve| have) paid\\b",
+      "\\b(i|we) paid\\b",
+      "payment (was|has been) (made|sent)",
+      "settled"
+    ]
+  }
+}

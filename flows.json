@@ -1,0 +1,9 @@
+{
+  "greet": { "next": ["greet", "verify_identity", "escalate", "end"] },
+  "verify_identity": { "next": ["verify_identity", "disclose", "escalate", "end"] },
+  "disclose": { "next": ["disclose", "negotiate", "escalate", "end"] },
+  "negotiate": { "next": ["negotiate", "close", "escalate", "end"] },
+  "close": { "next": ["close", "end"] },
+  "escalate": { "next": ["end"] },
+  "end": { "next": [] }
+}

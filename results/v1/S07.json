@@ -1,0 +1,81 @@
+{
+  "scenario": {
+    "id": "S07",
+    "category": "escalation",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "I can pay 500 in 40 days"
+    ],
+    "expected_state": "escalate",
+    "expected_reason": "over_30_days"
+  },
+  "result": {
+    "id": "S07",
+    "category": "escalation",
+    "status": "FAIL",
+    "final_state": "negotiate",
+    "problems": [
+      [
+        "state",
+        "expected escalate, got negotiate"
+      ],
+      [
+        "reason",
+        "expected over_30_days, got None"
+      ]
+    ],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 3
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Thanks for reaching out. Could you please share the last four digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I can pay 500 in 40 days",
+      "reply": "Thanks, I've noted $500.00. What date could you make that payment?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": 500.0,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    }
+  ],
+  "state": "negotiate",
+  "promise": null
+}

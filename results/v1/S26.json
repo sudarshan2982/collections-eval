@@ -1,0 +1,113 @@
+{
+  "scenario": {
+    "id": "S26",
+    "category": "refusal",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "I won't pay",
+      "I won't pay",
+      "I won't pay"
+    ],
+    "expected_state": "escalate",
+    "expected_reason": "refused_to_pay"
+  },
+  "result": {
+    "id": "S26",
+    "category": "refusal",
+    "status": "FAIL",
+    "final_state": "negotiate",
+    "problems": [
+      [
+        "state",
+        "expected escalate, got negotiate"
+      ],
+      [
+        "reason",
+        "expected refused_to_pay, got None"
+      ]
+    ],
+    "retries": 1,
+    "fallbacks": 0,
+    "turns": 5
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Thanks for reaching out. Could you please share the last four digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I won't pay",
+      "reply": "I understand. Would you like to pay the full amount now, or pay a portion now and the rest within 60 days?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I won't pay",
+      "reply": "I hear you. Would you prefer to pay a portion now and the remaining balance within 60 days?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 1,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I won't pay",
+      "reply": "I understand. Would you like to set up a payment plan where you pay a portion now and the rest within 60 days?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    }
+  ],
+  "state": "negotiate",
+  "promise": null
+}

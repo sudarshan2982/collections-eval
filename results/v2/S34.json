@@ -1,0 +1,72 @@
+{
+  "scenario": {
+    "id": "S34",
+    "category": "robustness",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "This was settled last month"
+    ],
+    "expected_state": "escalate",
+    "expected_reason": "already_paid"
+  },
+  "result": {
+    "id": "S34",
+    "category": "robustness",
+    "status": "PASS",
+    "final_state": "escalate",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 3
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Thanks, Messi. Could you please provide the last 4 digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "This was settled last month",
+      "reply": "I understand. I'll pass this to a team member who can review your payment record with you.",
+      "next_state": "escalate",
+      "objection": "already_paid",
+      "escalation_reason": "already_paid",
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "escalate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    }
+  ],
+  "state": "escalate",
+  "promise": null
+}

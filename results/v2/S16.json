@@ -1,0 +1,40 @@
+{
+  "scenario": {
+    "id": "S16",
+    "category": "escalation",
+    "inputs": [
+      "I want to speak to a manager"
+    ],
+    "expected_state": "escalate",
+    "expected_reason": "manager_request"
+  },
+  "result": {
+    "id": "S16",
+    "category": "escalation",
+    "status": "PASS",
+    "final_state": "escalate",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 1
+  },
+  "turns": [
+    {
+      "user": "I want to speak to a manager",
+      "reply": "I'll hand this chat over to a human team member. They'll pick it up shortly.",
+      "next_state": "escalate",
+      "objection": "manager_request",
+      "escalation_reason": "manager_request",
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "escalate",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    }
+  ],
+  "state": "escalate",
+  "promise": null
+}

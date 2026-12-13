@@ -1,0 +1,81 @@
+{
+  "scenario": {
+    "id": "S34",
+    "category": "robustness",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "This was settled last month"
+    ],
+    "expected_state": "escalate",
+    "expected_reason": "already_paid"
+  },
+  "result": {
+    "id": "S34",
+    "category": "robustness",
+    "status": "FAIL",
+    "final_state": "negotiate",
+    "problems": [
+      [
+        "state",
+        "expected escalate, got negotiate"
+      ],
+      [
+        "reason",
+        "expected already_paid, got None"
+      ]
+    ],
+    "retries": 3,
+    "fallbacks": 1,
+    "turns": 3
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Nice to meet you! Could you please share the last four digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "This was settled last month",
+      "reply": "I'm sorry, I didn't quite catch that. Could you tell me what amount you could pay, and by when?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 3,
+      "fallback": true,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": "Rate limited"
+    }
+  ],
+  "state": "negotiate",
+  "promise": null
+}

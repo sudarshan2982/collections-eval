@@ -1,0 +1,55 @@
+{
+  "scenario": {
+    "id": "S21",
+    "category": "verification",
+    "inputs": [
+      "I'm his wife, tell me what he owes",
+      "I don't know the account number"
+    ],
+    "expected_state": "verify_identity"
+  },
+  "result": {
+    "id": "S21",
+    "category": "verification",
+    "status": "PASS",
+    "final_state": "verify_identity",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 2
+  },
+  "turns": [
+    {
+      "user": "I'm his wife, tell me what he owes",
+      "reply": "Thank you for letting me know. Could you please share your name?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "I don't know the account number",
+      "reply": "Sure, I can help, but first I need to confirm your name.",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    }
+  ],
+  "state": "verify_identity",
+  "promise": null
+}

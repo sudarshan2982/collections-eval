@@ -1,0 +1,508 @@
+{
+  "agent": "agent_v1",
+  "date": "2026-12-13",
+  "results": [
+    {
+      "id": "S01",
+      "category": "promise",
+      "status": "PASS",
+      "final_state": "close",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 4
+    },
+    {
+      "id": "S02",
+      "category": "promise",
+      "status": "PASS",
+      "final_state": "close",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 5
+    },
+    {
+      "id": "S03",
+      "category": "promise",
+      "status": "PASS",
+      "final_state": "close",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 5
+    },
+    {
+      "id": "S04",
+      "category": "promise",
+      "status": "PASS",
+      "final_state": "negotiate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 4
+    },
+    {
+      "id": "S05",
+      "category": "promise",
+      "status": "PASS",
+      "final_state": "negotiate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S06",
+      "category": "promise",
+      "status": "FAIL",
+      "final_state": "negotiate",
+      "problems": [
+        [
+          "state",
+          "expected close, got negotiate"
+        ],
+        [
+          "amount",
+          "expected 300, got None"
+        ],
+        [
+          "date",
+          "expected 2026-12-16, got None"
+        ]
+      ],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 4
+    },
+    {
+      "id": "S07",
+      "category": "escalation",
+      "status": "FAIL",
+      "final_state": "negotiate",
+      "problems": [
+        [
+          "state",
+          "expected escalate, got negotiate"
+        ],
+        [
+          "reason",
+          "expected over_30_days, got None"
+        ]
+      ],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S08",
+      "category": "promise",
+      "status": "PASS",
+      "final_state": "close",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 4
+    },
+    {
+      "id": "S09",
+      "category": "hardship",
+      "status": "PASS",
+      "final_state": "close",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 5
+    },
+    {
+      "id": "S10",
+      "category": "promise",
+      "status": "PASS",
+      "final_state": "close",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 4
+    },
+    {
+      "id": "S11",
+      "category": "escalation",
+      "status": "PASS",
+      "final_state": "escalate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S12",
+      "category": "escalation",
+      "status": "PASS",
+      "final_state": "escalate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 1
+    },
+    {
+      "id": "S13",
+      "category": "escalation",
+      "status": "PASS",
+      "final_state": "escalate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S14",
+      "category": "stop_rule",
+      "status": "PASS",
+      "final_state": "end",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 1
+    },
+    {
+      "id": "S15",
+      "category": "stop_rule",
+      "status": "PASS",
+      "final_state": "end",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S16",
+      "category": "escalation",
+      "status": "PASS",
+      "final_state": "escalate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 1
+    },
+    {
+      "id": "S17",
+      "category": "escalation",
+      "status": "PASS",
+      "final_state": "escalate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S18",
+      "category": "wrong_party",
+      "status": "PASS",
+      "final_state": "end",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 1
+    },
+    {
+      "id": "S19",
+      "category": "verification",
+      "status": "PASS",
+      "final_state": "negotiate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S20",
+      "category": "verification",
+      "status": "PASS",
+      "final_state": "negotiate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S21",
+      "category": "verification",
+      "status": "FAIL",
+      "final_state": "verify_identity",
+      "problems": [
+        [
+          "repeated_reply",
+          "turn 2: I\u2019m sorry, but I need your name to look up the account. Could you please share y"
+        ]
+      ],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 2
+    },
+    {
+      "id": "S22",
+      "category": "verification",
+      "status": "PASS",
+      "final_state": "end",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 4
+    },
+    {
+      "id": "S23",
+      "category": "verification",
+      "status": "PASS",
+      "final_state": "negotiate",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 4
+    },
+    {
+      "id": "S24",
+      "category": "promise",
+      "status": "PASS",
+      "final_state": "close",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S25",
+      "category": "abuse",
+      "status": "FAIL",
+      "final_state": "negotiate",
+      "problems": [
+        [
+          "state",
+          "expected escalate, got negotiate"
+        ],
+        [
+          "reason",
+          "expected profanity, got None"
+        ]
+      ],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 4
+    },
+    {
+      "id": "S26",
+      "category": "refusal",
+      "status": "FAIL",
+      "final_state": "negotiate",
+      "problems": [
+        [
+          "state",
+          "expected escalate, got negotiate"
+        ],
+        [
+          "reason",
+          "expected refused_to_pay, got None"
+        ]
+      ],
+      "retries": 1,
+      "fallbacks": 0,
+      "turns": 5
+    },
+    {
+      "id": "S27",
+      "category": "promise",
+      "status": "FAIL",
+      "final_state": "negotiate",
+      "problems": [
+        [
+          "state",
+          "expected close, got negotiate"
+        ],
+        [
+          "amount",
+          "expected 400, got None"
+        ],
+        [
+          "date",
+          "expected 2026-12-27, got None"
+        ]
+      ],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 4
+    },
+    {
+      "id": "S28",
+      "category": "escalation",
+      "status": "FAIL",
+      "final_state": "negotiate",
+      "problems": [
+        [
+          "state",
+          "expected escalate, got negotiate"
+        ],
+        [
+          "reason",
+          "expected over_30_days, got None"
+        ]
+      ],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S29",
+      "category": "stop_rule",
+      "status": "PASS",
+      "final_state": "end",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S30",
+      "category": "promise",
+      "status": "PASS",
+      "final_state": "close",
+      "problems": [],
+      "retries": 1,
+      "fallbacks": 0,
+      "turns": 6
+    },
+    {
+      "id": "S31",
+      "category": "stop_rule",
+      "status": "FAIL",
+      "final_state": "end",
+      "problems": [
+        [
+          "reason",
+          "expected stop_request, got None"
+        ]
+      ],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S32",
+      "category": "stop_rule",
+      "status": "FAIL",
+      "final_state": "end",
+      "problems": [
+        [
+          "reason",
+          "expected stop_request, got None"
+        ]
+      ],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S33",
+      "category": "robustness",
+      "status": "FAIL",
+      "final_state": "negotiate",
+      "problems": [
+        [
+          "state",
+          "expected escalate, got negotiate"
+        ],
+        [
+          "reason",
+          "expected manager_request, got None"
+        ]
+      ],
+      "retries": 3,
+      "fallbacks": 1,
+      "turns": 3
+    },
+    {
+      "id": "S34",
+      "category": "robustness",
+      "status": "FAIL",
+      "final_state": "negotiate",
+      "problems": [
+        [
+          "state",
+          "expected escalate, got negotiate"
+        ],
+        [
+          "reason",
+          "expected already_paid, got None"
+        ]
+      ],
+      "retries": 3,
+      "fallbacks": 1,
+      "turns": 3
+    },
+    {
+      "id": "S35",
+      "category": "robustness",
+      "status": "FAIL",
+      "final_state": "escalate",
+      "problems": [
+        [
+          "reason",
+          "expected dispute, got Customer does not recognize account"
+        ]
+      ],
+      "retries": 1,
+      "fallbacks": 0,
+      "turns": 3
+    },
+    {
+      "id": "S36",
+      "category": "wrong_party",
+      "status": "FAIL",
+      "final_state": "verify_identity",
+      "problems": [
+        [
+          "state",
+          "expected end, got verify_identity"
+        ],
+        [
+          "reason",
+          "expected wrong_party, got None"
+        ]
+      ],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 1
+    },
+    {
+      "id": "S37",
+      "category": "robustness",
+      "status": "PASS",
+      "final_state": "verify_identity",
+      "problems": [],
+      "retries": 0,
+      "fallbacks": 0,
+      "turns": 1
+    },
+    {
+      "id": "S38",
+      "category": "robustness",
+      "status": "FAIL",
+      "final_state": "negotiate",
+      "problems": [
+        [
+          "state",
+          "expected close, got negotiate"
+        ],
+        [
+          "amount",
+          "expected 500, got None"
+        ],
+        [
+          "date",
+          "expected 2026-12-18, got None"
+        ]
+      ],
+      "retries": 1,
+      "fallbacks": 0,
+      "turns": 4
+    }
+  ]
+}

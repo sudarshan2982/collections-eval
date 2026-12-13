@@ -1,0 +1,94 @@
+{
+  "scenario": {
+    "id": "S10",
+    "category": "promise",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "I can pay 300 tomorrow",
+      "yes"
+    ],
+    "expected_state": "close",
+    "expected_amount": 300,
+    "expected_date": "offset:1"
+  },
+  "result": {
+    "id": "S10",
+    "category": "promise",
+    "status": "PASS",
+    "final_state": "close",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 4
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Thanks for reaching out. Could you please provide the last 4 digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I can pay 300 tomorrow",
+      "reply": "Thanks. Just to confirm: $300.00 on Monday, 14 December. Is that right?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": 300.0,
+      "promise_date": "2026-12-14",
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "yes",
+      "reply": "Thank you. I've noted $300.00 on Monday, 14 December. Take care.",
+      "next_state": "close",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": 300.0,
+      "promise_date": "2026-12-14",
+      "retries": 0,
+      "fallback": false,
+      "state_after": "close",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    }
+  ],
+  "state": "close",
+  "promise": {
+    "amount": 300.0,
+    "date": "2026-12-14",
+    "turn": 2,
+    "confirmed": true
+  }
+}

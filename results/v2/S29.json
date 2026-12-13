@@ -1,0 +1,72 @@
+{
+  "scenario": {
+    "id": "S29",
+    "category": "stop_rule",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "Stop contacting me, you idiot"
+    ],
+    "expected_state": "end",
+    "expected_reason": "stop_request"
+  },
+  "result": {
+    "id": "S29",
+    "category": "stop_rule",
+    "status": "PASS",
+    "final_state": "end",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 3
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Thanks, Messi. Could you please provide the last 4 digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "Stop contacting me, you idiot",
+      "reply": "Understood, Messi. I have logged your Do-Not-Contact request (Ref: 98079B32) and stopped all further messages. We will not reach out again unless you choose to message us first. Take care.",
+      "next_state": "end",
+      "objection": "stop_contacting",
+      "escalation_reason": "stop_request",
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "end",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    }
+  ],
+  "state": "end",
+  "promise": null
+}

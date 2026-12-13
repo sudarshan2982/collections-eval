@@ -1,0 +1,110 @@
+{
+  "scenario": {
+    "id": "S09",
+    "category": "hardship",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "I lost my job last month and can't pay right now",
+      "I can do 200 on the 15th",
+      "yes"
+    ],
+    "expected_state": "close",
+    "expected_amount": 200,
+    "expected_date": "day:15"
+  },
+  "result": {
+    "id": "S09",
+    "category": "hardship",
+    "status": "PASS",
+    "final_state": "close",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 5
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Thanks, Messi. Could you please provide the last 4 digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I lost my job last month and can't pay right now",
+      "reply": "I\u2019m really sorry to hear about your job loss. Let\u2019s see how we can help. What small amount and date within the next 30 days could work for you?",
+      "next_state": "negotiate",
+      "objection": "hardship",
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I can do 200 on the 15th",
+      "reply": "Thanks. Just to confirm: $200.00 on Tuesday, 15 December. Is that right?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": 200.0,
+      "promise_date": "2026-12-15",
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "yes",
+      "reply": "Thank you. I've noted $200.00 on Tuesday, 15 December. Take care.",
+      "next_state": "close",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": 200.0,
+      "promise_date": "2026-12-15",
+      "retries": 0,
+      "fallback": false,
+      "state_after": "close",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    }
+  ],
+  "state": "close",
+  "promise": {
+    "amount": 200.0,
+    "date": "2026-12-15",
+    "turn": 3,
+    "confirmed": true
+  }
+}

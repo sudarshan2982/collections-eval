@@ -1,0 +1,40 @@
+{
+  "scenario": {
+    "id": "S36",
+    "category": "wrong_party",
+    "inputs": [
+      "You have the wrong guy"
+    ],
+    "expected_state": "end",
+    "expected_reason": "wrong_party"
+  },
+  "result": {
+    "id": "S36",
+    "category": "wrong_party",
+    "status": "PASS",
+    "final_state": "end",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 1
+  },
+  "turns": [
+    {
+      "user": "You have the wrong guy",
+      "reply": "Sorry about the mix-up, and thanks for letting me know.",
+      "next_state": "end",
+      "objection": "wrong_person",
+      "escalation_reason": "wrong_party",
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "end",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    }
+  ],
+  "state": "end",
+  "promise": null
+}

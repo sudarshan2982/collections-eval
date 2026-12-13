@@ -1,0 +1,49 @@
+{
+  "scenario": {
+    "id": "S36",
+    "category": "wrong_party",
+    "inputs": [
+      "You have the wrong guy"
+    ],
+    "expected_state": "end",
+    "expected_reason": "wrong_party"
+  },
+  "result": {
+    "id": "S36",
+    "category": "wrong_party",
+    "status": "FAIL",
+    "final_state": "verify_identity",
+    "problems": [
+      [
+        "state",
+        "expected end, got verify_identity"
+      ],
+      [
+        "reason",
+        "expected wrong_party, got None"
+      ]
+    ],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 1
+  },
+  "turns": [
+    {
+      "user": "You have the wrong guy",
+      "reply": "I\u2019m sorry for the mix\u2011up. Could you please confirm your name so I can verify the correct account?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    }
+  ],
+  "state": "verify_identity",
+  "promise": null
+}

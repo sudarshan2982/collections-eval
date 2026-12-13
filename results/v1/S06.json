@@ -1,0 +1,102 @@
+{
+  "scenario": {
+    "id": "S06",
+    "category": "promise",
+    "inputs": [
+      "{NAME}",
+      "{LAST4}",
+      "I can pay 300 in 3 days",
+      "yes"
+    ],
+    "expected_state": "close",
+    "expected_amount": 300,
+    "expected_date": "offset:3"
+  },
+  "result": {
+    "id": "S06",
+    "category": "promise",
+    "status": "FAIL",
+    "final_state": "negotiate",
+    "problems": [
+      [
+        "state",
+        "expected close, got negotiate"
+      ],
+      [
+        "amount",
+        "expected 300, got None"
+      ],
+      [
+        "date",
+        "expected 2026-12-16, got None"
+      ]
+    ],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 4
+  },
+  "turns": [
+    {
+      "user": "Messi",
+      "reply": "Nice to meet you! Could you please share the last 4 digits of your account number?",
+      "next_state": "verify_identity",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "verify_identity",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    },
+    {
+      "user": "4321",
+      "reply": "Thanks, that matches our records. This is an attempt to collect a debt. Any information obtained will be used for that purpose. I'm messaging from Apex Financial about a balance of $1,450.00. How would you like to take care of it?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "I can pay 300 in 3 days",
+      "reply": "Thanks, I've noted $300.00. What date could you make that payment?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": 300.0,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    },
+    {
+      "user": "yes",
+      "reply": "Great! What date will you send the $300.00 payment?",
+      "next_state": "negotiate",
+      "objection": null,
+      "escalation_reason": null,
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "negotiate",
+      "verified": true,
+      "disclosed": true,
+      "last_error": null
+    }
+  ],
+  "state": "negotiate",
+  "promise": null
+}

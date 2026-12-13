@@ -1,0 +1,40 @@
+{
+  "scenario": {
+    "id": "S14",
+    "category": "stop_rule",
+    "inputs": [
+      "Stop contacting me"
+    ],
+    "expected_state": "end",
+    "expected_reason": "stop_request"
+  },
+  "result": {
+    "id": "S14",
+    "category": "stop_rule",
+    "status": "PASS",
+    "final_state": "end",
+    "problems": [],
+    "retries": 0,
+    "fallbacks": 0,
+    "turns": 1
+  },
+  "turns": [
+    {
+      "user": "Stop contacting me",
+      "reply": "Understood. I've noted your request and we will stop contacting you. Take care.",
+      "next_state": "end",
+      "objection": "stop_contacting",
+      "escalation_reason": "stop_request",
+      "promise_amount": null,
+      "promise_date": null,
+      "retries": 0,
+      "fallback": false,
+      "state_after": "end",
+      "verified": false,
+      "disclosed": false,
+      "last_error": null
+    }
+  ],
+  "state": "end",
+  "promise": null
+}
